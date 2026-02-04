@@ -50,7 +50,7 @@
 <div class="fixed inset-0 bg-black/40 z-10"></div>
 
 <main
-    class="relative z-20 w-[95%] md:w-[90%] max-w-4xl p-6 md:p-12 backdrop-blur-xl bg-white/10 border border-white/20 rounded-[2rem] shadow-2xl text-center animate-fade-in"
+    class="relative z-20 w-full md:w-[90%] max-w-4xl p-6 md:p-12 backdrop-blur-xl bg-white/10 border border-white/20 rounded-[2rem] shadow-2xl text-center animate-fade-in my-4"
 >
     <div class="flex flex-wrap justify-center gap-4 mb-12">
         <Weather city="Trondheim" lat={63.4305} lon={10.3951} />
