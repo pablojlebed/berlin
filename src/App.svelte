@@ -52,14 +52,16 @@
 <main
     class="relative z-20 w-full md:w-[90%] max-w-4xl p-6 md:p-12 backdrop-blur-xl bg-white/10 border border-white/20 rounded-[2rem] shadow-2xl text-center animate-fade-in my-4"
 >
-    <div class="flex flex-wrap justify-center gap-4 mb-12">
+    <div
+        class="grid grid-cols-2 gap-3 md:gap-4 mb-8 md:mb-12 w-full max-w-lg mx-auto"
+    >
         <Weather city="Trondheim" lat={63.4305} lon={10.3951} />
         <Weather city="Berlin" lat={52.52} lon={13.405} />
     </div>
 
-    <header class="mb-12">
+    <header class="mb-6 md:mb-12">
         <h1
-            class="font-serif text-5xl md:text-6xl mb-4 bg-gradient-to-r from-[#ff8c61] to-[#ff5e62] bg-clip-text text-transparent tracking-tight"
+            class="font-serif text-3xl md:text-6xl mb-2 md:mb-4 bg-gradient-to-r from-[#ff8c61] to-[#ff5e62] bg-clip-text text-transparent tracking-tight leading-tight"
         >
             Until Micaela comes home
         </h1>
@@ -70,11 +72,13 @@
         </p>
     </header>
 
-    <div class="mb-12">
+    <div class="mb-6 md:mb-12">
         <Map />
     </div>
 
-    <section class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+    <section
+        class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mb-6 md:mb-12"
+    >
         {#if finished}
             <div
                 class="col-span-full text-5xl font-serif italic bg-gradient-to-r from-[#ff8c61] to-[#ff5e62] bg-clip-text text-transparent animate-pulse"
@@ -83,11 +87,13 @@
             </div>
         {:else}
             {#each [{ val: days, label: "Days" }, { val: hours, label: "Hours" }, { val: minutes, label: "Minutes" }, { val: seconds, label: "Seconds" }] as item}
-                <div class="flex flex-col gap-2">
-                    <span class="text-6xl font-semibold drop-shadow-lg"
+                <div class="flex flex-col gap-1 md:gap-2">
+                    <span
+                        class="text-4xl md:text-6xl font-semibold drop-shadow-lg"
                         >{item.val}</span
                     >
-                    <span class="text-xs uppercase tracking-[0.2em] opacity-70"
+                    <span
+                        class="text-[0.6rem] md:text-xs uppercase tracking-[0.2em] opacity-70"
                         >{item.label}</span
                     >
                 </div>
